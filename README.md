@@ -1,33 +1,13 @@
-# Alexandre Moundy
+# Salut, moi c'est Alex
 
-🎓 Étudiant en 2e année de **Bachelor Cybersécurité & IA** à l'IPSSI Nice  
-📍 Sophia Antipolis, Côte d'Azur  
-🔎 Je recherche un **stage de 2 à 4 mois** (mai à septembre 2027), puis une **alternance** dès septembre 2027 en **administration systèmes et réseaux**, **infrastructure** ou **SOC**.
+Étudiant en 2e année de Bachelor cybersécurité & IA à l'IPSSI Nice.
 
-## Expérience
+Ce qui m'intéresse surtout : l'infra, l'admin systèmes et réseaux, et le côté SOC. Je cherche un stage pour mai à septembre 2027, puis une alternance à la rentrée, sur la Côte d'Azur.
 
-**Stagiaire DevOps / Qualité CI/CD, Nextsourcia** (mai à juillet 2026)
-- Déploiement sur **Kubernetes** avec **Flux** et **Kustomize**, registre **Harbor**
-- Pipelines **CI/CD GitHub Actions**, Dockerfiles, load balancer
-- Supervision avec **Prometheus**, **Grafana** et **Loki**
-- Sécurité du cluster avec **Kyverno** et **Falco**
+Cet été, j'étais en stage chez Nextsourcia. J'y ai travaillé sur du Kubernetes (Flux, Kustomize, Harbor), de la CI/CD avec GitHub Actions, de la supervision Prometheus / Grafana / Loki, et un peu de sécu sur le cluster avec Kyverno et Falco.
 
-## Compétences
+Sinon je touche à Windows Server / AD, Linux, Proxmox, VMware, Cisco (CCNA 1-2), Docker et Bash.
 
-| Domaine | Outils |
-|---|---|
-| Systèmes | Windows Server 2022, Active Directory, Linux (Ubuntu), Bash |
-| Réseau | Cisco (CCNA 1 et 2) |
-| Virtualisation | Proxmox, VMware ESXi, Hyper-V |
-| Conteneurs et orchestration | Docker, Kubernetes |
-| Supervision | Prometheus, Grafana, Loki |
-| Sécurité | Kali Linux, Kyverno, Falco |
-
-## Projets
-
-- 🧪 **Homelab** *(en cours)* : Active Directory, serveurs Linux et SOC sur Proxmox
-- 🎮 [**Bully-Archipelago**](https://github.com/LC-Alex/Bully-Archipelago) : randomizer multijoueur Archipelago pour *Bully: Scholarship Edition* (Python)
-
-## Contact
+En ce moment je monte un homelab (AD + Wazuh sur Proxmox). Il est privé pour l'instant, je le passerai en public quand il tournera vraiment.
 
 [LinkedIn](https://www.linkedin.com/in/alexandre-moundy-74835a363/)
