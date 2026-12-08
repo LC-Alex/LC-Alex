@@ -1,16 +1,33 @@
-## Hi there 👋
+# Alexandre Moundy
 
-<!--
-**LC-Alex/LC-Alex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en 2e année de **Bachelor Cybersécurité & IA** à l'IPSSI Nice  
+📍 Sophia Antipolis, Côte d'Azur  
+🔎 Je recherche un **stage de 2 à 4 mois** (mai à septembre 2027), puis une **alternance** dès septembre 2027 en **administration systèmes et réseaux**, **infrastructure** ou **SOC**.
 
-Here are some ideas to get you started:
+## Expérience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stagiaire DevOps / Qualité CI/CD, Nextsourcia** (mai à juillet 2026)
+- Déploiement sur **Kubernetes** avec **Flux** et **Kustomize**, registre **Harbor**
+- Pipelines **CI/CD GitHub Actions**, Dockerfiles, load balancer
+- Supervision avec **Prometheus**, **Grafana** et **Loki**
+- Sécurité du cluster avec **Kyverno** et **Falco**
+
+## Compétences
+
+| Domaine | Outils |
+|---|---|
+| Systèmes | Windows Server 2022, Active Directory, Linux (Ubuntu), Bash |
+| Réseau | Cisco (CCNA 1 et 2) |
+| Virtualisation | Proxmox, VMware ESXi, Hyper-V |
+| Conteneurs et orchestration | Docker, Kubernetes |
+| Supervision | Prometheus, Grafana, Loki |
+| Sécurité | Kali Linux, Kyverno, Falco |
+
+## Projets
+
+- 🧪 **Homelab** *(en cours)* : Active Directory, serveurs Linux et SOC sur Proxmox
+- 🎮 [**Bully-Archipelago**](https://github.com/LC-Alex/Bully-Archipelago) : randomizer multijoueur Archipelago pour *Bully: Scholarship Edition* (Python)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alexandre-moundy-74835a363/)
