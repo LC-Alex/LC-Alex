@@ -1,4 +1,4 @@
-# Salut, moi c'est Alex
+# Salut, moi c'est Alexandre
 
 Étudiant en 2e année de Bachelor cybersécurité & IA à l'IPSSI Nice.
 
